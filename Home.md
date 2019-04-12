@@ -1,1 +1,1 @@
-Welcome to the Autospix.com wiki!
+Welcome to the [Autospix](https://autospix.com) wiki!
